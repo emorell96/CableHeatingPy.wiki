@@ -14,4 +14,4 @@ Next the convection losses of the system are written as follow: ![f8] with ![f9]
 [f6]: https://chart.apis.google.com/chart?cht=tx&chl=T_c
 [f7]: https://chart.apis.google.com/chart?cht=tx&chl=T_a
 [f8]: https://chart.apis.google.com/chart?cht=tx&chl=P_c=h\pi%20D(T_c-T_a)
-[f9]: https://chart.apis.google.com/chart?cht=tx&chl=h=\lambda%20Nu%20K_wd%20/D
+[f9]: https://chart.apis.google.com/chart?cht=tx&chl=h=\lambda%20Nu%20K_{wd}%20/D
